@@ -1,4 +1,4 @@
-# Kafka Benchmark Toolkit — README
+# Kafka Benchmark Toolkit
 
 ## Contents
 - Prerequisites  
