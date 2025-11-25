@@ -6,13 +6,13 @@
 
 KAFKA_BIN="/opt/kafka/bin"
 TOPIC="perf-test-topic"
-RESULTS_FILE="results_3node-2.csv"
+RESULTS_FILE="results_3nodes.csv"
 
 # Listeners with 3-node bootstrap servers
 declare -A BOOTSTRAPS
-BOOTSTRAPS["PLAINTEXT"]="plaintext-kafka-server:9092,plaintext-kafka-server:9082"
-BOOTSTRAPS["SSL"]="ssl-kafka-server:9095,ssl-kafka-server:9085"
-BOOTSTRAPS["SASL_SSL"]="sasl-ssl-kafka-server:9094,sasl-ssl-kafka-server:9084"
+BOOTSTRAPS["PLAINTEXT"]="plaintext-kafka-server-1:9092,plaintext-kafka-server-2:9092,plaintext-kafka-server-3:9092"
+BOOTSTRAPS["SSL"]="ssl-kafka-server-1:9095,ssl-kafka-server-2:9095,ssl-kafka-server-3:9095"
+BOOTSTRAPS["SASL_SSL"]="sasl-ssl-kafka-server-1:9094,sasl-ssl-kafka-server-2:9094,sasl-ssl-kafka-server-3:9094"
 
 # Security property files
 SSL_PROPS="/opt/kafka/ssl_client.properties"
